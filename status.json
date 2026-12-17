@@ -1,7 +1,11 @@
 {
   "online": false,
-  "ultima_verificacao": "17/12/2026 às 16:31:34",
+  "ultima_verificacao": "17/12/2026 às 20:05:23",
   "historico": [
+    {
+      "data": "17/12/2026 às 20:05:23",
+      "status": "CAIU"
+    },
     {
       "data": "17/12/2026 às 16:31:34",
       "status": "CAIU"
@@ -36,10 +40,6 @@
     },
     {
       "data": "14/12/2026 às 04:12:25",
-      "status": "CAIU"
-    },
-    {
-      "data": "13/12/2026 às 14:41:45",
       "status": "CAIU"
     }
   ]
